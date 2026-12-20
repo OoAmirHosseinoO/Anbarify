@@ -1,0 +1,6 @@
+{
+  "name": "Anbarify",
+  "description": "پنل مدیریت وب فارسی و راست‌به‌چپ برای پایش و مدیریت شبکه داروخانه‌های Anbarify",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
